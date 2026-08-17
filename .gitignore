@@ -1,0 +1,57 @@
+# ---------- Python ----------
+venv/
+env/
+ENV/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.Python
+build/
+dist/
+*.sqlite3
+db.sqlite3
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Django
+*.log
+local_settings.py
+staticfiles/
+media/
+
+# Environment variables / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# ---------- Node.js ----------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json.bak
+.npm/
+dist/
+build/
+
+# ---------- IDE / Editor ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Logs ----------
+*.log
+logs/
